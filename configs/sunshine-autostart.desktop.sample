@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Sunshine
+Comment=Start Sunshine (Moonlight host) with the desktop session
+Exec=/usr/bin/env systemctl --user start app-dev.lizardbyte.app.Sunshine.service
+X-GNOME-Autostart-enabled=true
+# Install as: ~/.config/autostart/sunshine.desktop

@@ -1,0 +1,22 @@
+# Never commit these
+.env
+*.pem
+*.key
+credentials*
+sunshine_state.json
+# Game content and BIOS never belong here
+*.iso
+*.bin
+*.cue
+*.chd
+*.nes
+*.sfc
+*.smc
+*.z64
+*.n64
+*.gba
+*.nds
+*.rvz
+*.wbfs
+bios/
+roms/

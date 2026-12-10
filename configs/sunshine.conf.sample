@@ -1,0 +1,11 @@
+# Sanitized sample. Only the settings this setup changes; everything else is default.
+# Never put the web-UI username or password here (Sunshine stores credentials separately).
+
+# Video encoder: vaapi for AMD/Intel GPUs on Linux (hevc_vaapi / h264_vaapi are chosen automatically)
+encoder = vaapi
+
+# The DRM render node of the integrated GPU (see: ls /dev/dri)
+adapter_name = /dev/dri/renderD128
+
+# Addresses you use to open the web UI, so its CSRF check lets you in
+csrf_allowed_origins = https://<HOST_ADDRESS>:47990,https://localhost:47990

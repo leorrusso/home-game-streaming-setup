@@ -1,0 +1,39 @@
+{
+  "env": {},
+  "apps": [
+    {
+      "name": "Desktop",
+      "image-path": "desktop.png"
+    },
+    {
+      "name": "RetroArch",
+      "detached": [
+        "flatpak run org.libretro.RetroArch --fullscreen"
+      ],
+      "prep-cmd": [
+        {
+          "do": "",
+          "undo": "flatpak kill org.libretro.RetroArch"
+        }
+      ],
+      "auto-detach": "true",
+      "wait-all": "true",
+      "image-path": "<CONFIG_DIR>/retroarch.png"
+    },
+    {
+      "name": "PCSX2 (PS2)",
+      "detached": [
+        "flatpak run net.pcsx2.PCSX2 -bigpicture -fullscreen"
+      ],
+      "prep-cmd": [
+        {
+          "do": "",
+          "undo": "flatpak kill net.pcsx2.PCSX2"
+        }
+      ],
+      "auto-detach": "true",
+      "wait-all": "true",
+      "image-path": "<CONFIG_DIR>/pcsx2.png"
+    }
+  ]
+}
